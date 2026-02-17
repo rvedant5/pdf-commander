@@ -1,0 +1,5 @@
+flask==3.0.0
+flask-cors==4.0.0
+pypdf==4.0.1
+pikepdf==8.10.1
+cryptography>=3.1
